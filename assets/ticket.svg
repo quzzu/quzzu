@@ -2252,9 +2252,15 @@
 <path fill="#0b1130" d="M807 0h113v136h-113z" opacity="0.42"/>
 <path stroke="#e5d4f0" fill="none" stroke-width="1" d="M807 15V121" opacity="0.28"/>
 <path stroke="#eeceac" stroke-opacity=".78" stroke-width="1.5" stroke-dasharray="3 6" d="M807 15V121"/>
-<g fill="none" stroke="#ffe4af" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6">
-<path d="M845 68h36m-12 -12l12 12 -12 12"/>
-</g>
+<defs>
+<linearGradient id="stampGold" x2="0" y2="1"><stop stop-color="#fff0b6"/><stop offset=".58" stop-color="#ffcf7b"/><stop offset="1" stop-color="#ff9c59"/></linearGradient>
+<path id="pad" d="M-9-14h5v2h1v6h-1v2h-5v-2h-1v-6h1zM4-14h5v2h1v6H9v2H4v-2H3v-6h1zM-16-6h4v2h2v6h-1v1h-5V1h-2v-5h2zM12-6h4v2h2v5h-2v2h-5V2h-1v-6h2zM-4-1h8v2h2v2h2v2h2v2h2v6h-2v2H5v-1H2v-1h-4v1h-3v1h-5v-2h-2V7h2V5h2V3h2V1h2Z"/>
+<path id="ticketSpark" d="M-1-5h2v3h1v1h3v2H2v1H1v3h-2V2h-1V1h-3v-2h3v-1h1z"/>
+</defs>
+<g transform="translate(863 68)"><circle r="30" fill="#262047" fill-opacity=".48" stroke="#ebae6c" stroke-width="1" stroke-opacity=".74"/>
+<circle r="26.5" fill="none" stroke="#ffdc92" stroke-opacity=".56" stroke-dasharray="1.25 3.4" stroke-width="1.2"/><circle r="32" fill="url(#light)" opacity=".17"/><g transform="rotate(14) scale(.88)"><use href="#pad" y="2" fill="#bc644c" opacity=".6"/>
+<use href="#pad" fill="url(#stampGold)"/>
+<path fill="#fff4c2" d="M-9-13h4v2h-4zm13 0h4v2H4zM-16-5h3v2h-3zm29 0h3v2h-3zM-3 0h5v1h-5z" opacity=".8"/></g><g transform="translate(22 -20) scale(0.8)"><use href="#ticketSpark" fill="#ffe599" class="a"/></g><g transform="translate(-24 18) scale(0.6)"><use href="#ticketSpark" fill="#ffdf90" class="c"/></g></g>
 <g transform="translate(35 39) scale(1.24)">
 <path fill="#ffd586" d="M-1-6h2v3h1v1h1v1h3v2H3v1H2v1H1v3h-2V3h-1V2h-1V1h-3v-2h3v-1h1v-1h1z"/>
 </g>
