@@ -117,9 +117,9 @@
 <g transform="translate(855 146)"><title>2026-12-12 · 1</title><g class="ambient">
 <circle cx="0" cy="0" r="14" fill="url(#haze)"/>
 </g><use href="#star" transform="scale(0.72)" fill="#ffe291"/></g>
-<g transform="translate(888 146)"><title>2026-12-26 · 2</title><g class="ambient">
+<g transform="translate(888 146)"><title>2026-12-26 · 8</title><g class="ambient">
 <circle cx="0" cy="0" r="14" fill="url(#haze)"/>
-</g><use href="#star" transform="scale(0.8)" fill="#ffe291"/></g>
+</g><use href="#star" transform="scale(1)" fill="#ffe291"/></g>
 <path fill="#7e568c" d="M-8 177h22v23h-22z"/>
 <path fill="#ffd283" d="M4 180h2v2h-2z"/>
 <path fill="#aa7aab" d="M3 187h2v2h-2z"/>
