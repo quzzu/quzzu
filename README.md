@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/quzzu?tab=repositories"><img src="./assets/ticket.svg" width="100%" alt="NEXT STOP · Projects — Browse quzzu’s public repositories."></a>
+  <a href="https://github.com/quzzu?tab=repositories"><img src="./assets/ticket.svg?v=906b2c1" width="100%" alt="NEXT STOP · Projects — Browse quzzu’s public repositories."></a>
 </p>
 
 <details>
