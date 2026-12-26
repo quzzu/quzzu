@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/quzzu?tab=repositories"><img src="./assets/ticket.svg" width="100%" alt="下一站 · Projects。跟着小黑猫，浏览 quzzu 的公开仓库。"></a>
+  <a href="https://github.com/quzzu?tab=repositories"><img src="./assets/ticket.svg" width="100%" alt="NEXT STOP · Projects — Browse quzzu’s public repositories."></a>
 </p>
 
 <details>
-  <summary>🐾 轻轻叫醒它</summary>
+  <summary>🐾 Gently wake the cat</summary>
   <p align="center">
-    <img src="./assets/nap.svg" width="200" alt="黑猫睁了一下眼，又趴回了键盘上。"><br>
-    <samp>再睡五分钟，就五分钟。</samp>
+    <img src="./assets/nap.svg" width="200" alt="The black cat opens its eyes for a moment, then settles back onto the keyboard."><br>
+    <samp>Five more minutes… just five.</samp>
   </p>
 </details>
